@@ -89,7 +89,7 @@ const inputField = {
 const buttonContainer = {
   display: "flex",
   justifyContent: "flex-end",
-  marginTop: "16px",
+  marginTop: "8px",
 };
 const buttonStyle = {
   padding: "8px 30px",
